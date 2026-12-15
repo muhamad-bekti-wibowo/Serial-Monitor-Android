@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FTDI (FT232R, FT2232, FT232H, FT-X) -->
+    <usb-device vendor-id="1027" />
+    <!-- Silicon Labs CP210x (CP2102, CP2104, CP2105, CP2108) -->
+    <usb-device vendor-id="4292" />
+    <!-- Prolific PL2303 -->
+    <usb-device vendor-id="1659" />
+    <!-- QinHeng Electronics (CH340, CH341, CH9102) -->
+    <usb-device vendor-id="6790" />
+    <!-- Arduino SA -->
+    <usb-device vendor-id="9025" />
+    <!-- Espressif Systems (ESP32-S2 / S3 / C3 / C6 USB-JTAG/Serial) -->
+    <usb-device vendor-id="12346" />
+    <!-- Raspberry Pi (RP2040 / Pico CDC) -->
+    <usb-device vendor-id="11914" />
+    <!-- STMicroelectronics (STM32 Virtual COM Port) -->
+    <usb-device vendor-id="1155" />
+    <!-- Generic USB CDC / ACM (Communication Device Class = 2) -->
+    <usb-device class="2" />
+</resources>
